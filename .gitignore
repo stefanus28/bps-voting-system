@@ -1,0 +1,34 @@
+# ============================================================
+# FILE SENSITIF - JANGAN DIUPLOAD KE GITHUB
+# ============================================================
+
+# Database dengan data asli pegawai BPS
+*.sql
+
+# Konfigurasi database dengan password
+koneksi.php
+
+# Foto profil user (data pribadi pegawai)
+uploads/*.jpg
+uploads/*.jpeg
+uploads/*.png
+uploads/*.gif
+uploads/*.webp
+uploads/pending/
+
+# Log file
+*.log
+debug_admin.log
+
+# File environment lokal
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/settings.json
+.idea/

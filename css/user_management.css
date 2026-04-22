@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+  }
+
+  .sidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #ddd;
+    min-height: 100vh;
+  }
+
+  .sidebar-heading {
+    color: #28a745;
+  }
+
+  .nav-link {
+    color: #555;
+  }
+
+  .nav-link.active {
+    color: #28a745;
+    font-weight: bold;
+  }
+
+  .card {
+    border: none;
+    border-radius: 8px;
+  }
+
+  .table-responsive {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Green and white table theme */
+  table {
+    background-color: #fff;
+    width: 100%;
+    margin-bottom: 1rem;
+    border-collapse: collapse;
+  }
+
+  thead {
+    background-color: #28a745;
+    color: white;
+  }
+
+  thead th {
+    text-align: center;
+    padding: 10px;
+  }
+
+  tbody tr {
+    border-bottom: 1px solid #ddd;
+  }
+
+  tbody tr:hover {
+    background-color: #e8f5e9;
+  }
+
+  tbody td {
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+  }
+
+  .profile-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+  }
+
+  .btn-primary, .btn-danger, .btn-secondary, .btn-success {
+    border-radius: 5px;
+    padding: 6px 12px;
+  }
+
+  .search-bar {
+    margin-bottom: 20px;
+  }
+
+  @media (max-width: 768px) {
+    .table-responsive {
+      padding: 10px;
+    }
+
+    tbody td {
+      padding: 8px;
+    }
+
+    .search-bar input {
+      width: 100%;
+    }
+
+    .sidebar {
+      height: auto;
+    }
+  }
